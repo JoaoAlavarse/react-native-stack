@@ -1,6 +1,6 @@
+import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { Link, useNavigation } from "expo-router";
 import { Button, View } from "react-native";
-import { NativeStackNavigationProp } from "react-native-screens/lib/typescript/native-stack/types";
 
 type Screens = {
   teladois: undefined;
@@ -23,7 +23,8 @@ export default function Index() {
         title="Navegar Botao"
         onPress={() => navigation.navigate("teladois")}
       />
-      <Link href={"/teladois"}>Navegar</Link>
+
+      <Link href="/teladois">Navegar</Link>
     </View>
   );
 }
